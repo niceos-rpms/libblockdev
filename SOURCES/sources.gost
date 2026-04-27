@@ -1,0 +1,3 @@
+e8ab6e4b19e1d1c9cd0582715a77b13c57b8d411c58c6559d35d85455d6d3efe  0001-Add-function-to-set-persistent-flags-for-LUKS.patch
+32cc57014c6ca72c68cdd9c1eb86683b80abaa246387cd5c3394ff75d49c8e9d  libatasmart-overall_drive_self-assessment.patch
+b24ba3bf817afc053c6cd57e43d2c18fda1e0879eb76aa5bad12faaf00710380  libblockdev-3.3.0.tar.gz

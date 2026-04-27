@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libblockdev",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.3.0-1",
+        "old": "3.3.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libblockdev",
+        "old": "libblockdev"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.3.0",
+        "old": "3.3.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "0001-Add-function-to-set-persistent-flags-for-LUKS.patch",
+        "libatasmart-overall_drive_self-assessment.patch",
+        "libblockdev-3.3.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5dd4a132c27354f923d8aa85155425af61617a2054e41da0f2841ec625fbd0d9",
+      "exists_in_core": true,
+      "new_sha256": "5dd4a132c27354f923d8aa85155425af61617a2054e41da0f2841ec625fbd0d9",
+      "old_lock_sha256": "5dd4a132c27354f923d8aa85155425af61617a2054e41da0f2841ec625fbd0d9"
+    },
+    "spec_file": "libblockdev.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libblockdev",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/storaged-project/libblockdev"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libblockdev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libblockdev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5dd4a132c27354f923d8aa85155425af61617a2054e41da0f2841ec625fbd0d9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b316ec7d01563b4c1fd4e135cc2981eb0a7560f4657c620c5a5f578cfd629b56"
+        }
+      ],
+      "purl": "pkg:rpm/libblockdev@3.3.0-1",
+      "type": "library",
+      "version": "3.3.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c4738e1abedefffe886521f9f0e7a9306c6f50f7691d88e011438c88608bdfa7"
+        }
+      ],
+      "name": "libblockdev-3.3.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/storaged-project/libblockdev/releases/download/3.3.0/libblockdev-3.3.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libblockdev-3.3.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d4a53d02c33be7181eaa446acc9b5906e791b232ac3ded8a8c91fc786d72f477"
+        }
+      ],
+      "name": "0001-Add-function-to-set-persistent-flags-for-LUKS.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libblockdev/raw/rawhide/f/0001-Add-function-to-set-persistent-flags-for-LUKS.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-Add-function-to-set-persistent-flags-for-LUKS.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ab4184eee28de34c9fd1e9025bf3f557b98b2e80a65375fcef6e417b58f52e93"
+        }
+      ],
+      "name": "libatasmart-overall_drive_self-assessment.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libblockdev/raw/rawhide/f/libatasmart-overall_drive_self-assessment.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libatasmart-overall_drive_self-assessment.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/storaged-project/libblockdev"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libblockdev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libblockdev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5dd4a132c27354f923d8aa85155425af61617a2054e41da0f2841ec625fbd0d9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b316ec7d01563b4c1fd4e135cc2981eb0a7560f4657c620c5a5f578cfd629b56"
+        }
+      ],
+      "purl": "pkg:rpm/libblockdev@3.3.0-1",
+      "type": "library",
+      "version": "3.3.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

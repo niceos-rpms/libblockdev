@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 2,
+    "sources": 1,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "libblockdev-3.3.0.tar.gz",
+      "gost12": "b24ba3bf817afc053c6cd57e43d2c18fda1e0879eb76aa5bad12faaf00710380",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libblockdev-3.3.0.tar.gz",
+      "remote_url": "https://github.com/storaged-project/libblockdev/releases/download/3.3.0/libblockdev-3.3.0.tar.gz",
+      "sha256": "c4738e1abedefffe886521f9f0e7a9306c6f50f7691d88e011438c88608bdfa7",
+      "size": 1157061,
+      "token": "https://github.com/storaged-project/libblockdev/releases/download/3.3.0/libblockdev-3.3.0.tar.gz",
+      "wanted": "libblockdev-3.3.0.tar.gz"
+    },
+    {
+      "dst_name": "0001-Add-function-to-set-persistent-flags-for-LUKS.patch",
+      "gost12": "e8ab6e4b19e1d1c9cd0582715a77b13c57b8d411c58c6559d35d85455d6d3efe",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "0001-Add-function-to-set-persistent-flags-for-LUKS.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libblockdev/raw/rawhide/f/0001-Add-function-to-set-persistent-flags-for-LUKS.patch",
+      "sha256": "d4a53d02c33be7181eaa446acc9b5906e791b232ac3ded8a8c91fc786d72f477",
+      "size": 9172,
+      "token": "https://src.fedoraproject.org/rpms/libblockdev/raw/rawhide/f/0001-Add-function-to-set-persistent-flags-for-LUKS.patch",
+      "wanted": "0001-Add-function-to-set-persistent-flags-for-LUKS.patch"
+    },
+    {
+      "dst_name": "libatasmart-overall_drive_self-assessment.patch",
+      "gost12": "32cc57014c6ca72c68cdd9c1eb86683b80abaa246387cd5c3394ff75d49c8e9d",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "libatasmart-overall_drive_self-assessment.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libblockdev/raw/rawhide/f/libatasmart-overall_drive_self-assessment.patch",
+      "sha256": "ab4184eee28de34c9fd1e9025bf3f557b98b2e80a65375fcef6e417b58f52e93",
+      "size": 1691,
+      "token": "https://src.fedoraproject.org/rpms/libblockdev/raw/rawhide/f/libatasmart-overall_drive_self-assessment.patch",
+      "wanted": "libatasmart-overall_drive_self-assessment.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libblockdev",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.3.0-1",
+    "name": "libblockdev",
+    "release": "1",
+    "version": "3.3.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libblockdev.spec",
+    "gost12": "e4e23e5abb20edc25ac8fd2fca8302bb663849dcfd30ee9408a1084a393349b6",
+    "preprocessed_sha256": "38e659fbbe805c04ac03b44a9d16e1ac7d030370739cfc7e02e55661439aeea7",
+    "sha256": "5dd4a132c27354f923d8aa85155425af61617a2054e41da0f2841ec625fbd0d9"
+  }
+}
